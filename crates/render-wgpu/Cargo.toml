@@ -1,0 +1,15 @@
+[package]
+name = "render-wgpu"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+win-desktop.workspace = true
+windows.workspace = true
+wgpu = { version = "=27.0.1", default-features = false, features = ["std", "dx12", "wgsl"] }
+pollster = "0.4"
+
+[dev-dependencies]
+naga = { version = "27", features = ["wgsl-in"] }

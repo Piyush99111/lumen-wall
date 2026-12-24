@@ -1,0 +1,9 @@
+Lumen Wall | Live gallery
+Run DriftPanel.exe. Select a title to preview it. Apply wallpaper changes the desktop and stops the preview. Minimize to keep your wallpaper running. Closing the app stops playback.
+Eco and Balanced use silent 540p15 and 720p24 copies for bundled videos. Original uses the source. Newly added MP4s without matching copies in Eco and Balanced use presentation caps only. Add MP4 and WGSL files in Wallpapers and click Refresh.
+NASA Scientific Visualization Studio videos
+Lunar Cycle - Moon Phases Loop, Ernie Wright, https://svs.gsfc.nasa.gov/4310/
+Blue Marble - Rotating Blue Marble, https://svs.gsfc.nasa.gov/3639/
+Solar Arcs and Crimson Sun - NASA SDO, https://svs.gsfc.nasa.gov/4323/
+Original videos and scaled frame-rate conversions. No endorsement implied.
+Shader design references for Sonar, Singularity and Code Rain - https://github.com/TrendCatcher2/shader-wallpapers

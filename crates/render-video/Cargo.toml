@@ -1,0 +1,16 @@
+[package]
+name = "render-video"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+win-desktop.workspace = true
+windows = { workspace = true, features = [
+    "Win32_Media_MediaFoundation", "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Direct3D", "Win32_Graphics_Dxgi_Common",
+    "Win32_Security", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Variant"
+] }
+
+
