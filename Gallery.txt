@@ -1,9 +1,14 @@
-Lumen Wall | Live gallery
-Run DriftPanel.exe. Select a title to preview it. Apply wallpaper changes the desktop and stops the preview. Minimize to keep your wallpaper running. Closing the app stops playback.
-Eco and Balanced use silent 540p15 and 720p24 copies for bundled videos. Original uses the source. Newly added MP4s without matching copies in Eco and Balanced use presentation caps only. Add MP4 and WGSL files in Wallpapers and click Refresh.
-NASA Scientific Visualization Studio videos
-Lunar Cycle - Moon Phases Loop, Ernie Wright, https://svs.gsfc.nasa.gov/4310/
-Blue Marble - Rotating Blue Marble, https://svs.gsfc.nasa.gov/3639/
-Solar Arcs and Crimson Sun - NASA SDO, https://svs.gsfc.nasa.gov/4323/
-Original videos and scaled frame-rate conversions. No endorsement implied.
-Shader design references for Sonar, Singularity and Code Rain - https://github.com/TrendCatcher2/shader-wallpapers
+Lumen Wall on Windows 11
+
+Run DriftPanel.exe and choose a shader or local MP4. Preview it, choose the quality and select Apply wallpaper. Minimize the gallery to stop preview rendering. Closing it stops the wallpaper and widgets.
+
+Use Open folder to add your own local MP4s and WGSL shaders, then Refresh. Eco and Balanced look for newer or equally recent versions with the same name in Wallpapers\Eco and Wallpapers\Balanced. Without them, the engine limits video presentation to 15 or 24 fps and still decodes the source. Original uses the source directly.
+
+Widgets
+Choose Clock + date, System monitor, Focus timer or Calendar. Select Dusk, Paper or Floating, adjust the color, size and opacity, then Save. Drag to move. Right-click to lock, hide or customize. If a widget is off-screen, reset its position in the editor. Clock and focus labels are saved locally in widget-*.txt. The focus timer resets when the app exits.
+
+Build from source
+Run .\Build.ps1 -Run in PowerShell from the repository root. See README.md for prerequisites, controls, diagnostics and renderer details. Video files and widget settings are excluded from the repository.
+
+Shader references
+https://github.com/TrendCatcher2/shader-wallpapers

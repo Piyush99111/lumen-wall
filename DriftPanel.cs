@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
 using System.Diagnostics;
@@ -108,7 +108,7 @@ class Gallery:Form {
  }
  Gallery(){
   Text="Lumen Wall";Font=new Font("Segoe UI",10);AutoScaleMode=AutoScaleMode.Dpi;
-  ClientSize=new Size(846,543);BackColor=Color.FromArgb(15,24,38);
+  ClientSize=new Size(846,603);BackColor=Color.FromArgb(15,24,38);
   FormBorderStyle=FormBorderStyle.FixedSingle;MaximizeBox=false;StartPosition=FormStartPosition.CenterScreen;
   Caption("L U M E N    /    W A L L",20,20,300,12,Color.Turquoise);
   title=Caption("",346,16,480,15,Color.White);
@@ -133,6 +133,19 @@ class Gallery:Form {
   apply.BackColor=Color.Teal;
   status=Caption("",20,490,630,10,Color.LightSteelBlue);
   stop=ActionBtn("Stop wallpaper",666,483,160,(s,e)=>{End(ref live);liveError="";UpdateStatus();});
+  var tiles=new DeskTile[4];
+  Caption("W I D G E T S",20,552,140,10,Color.Turquoise);
+  var names=new[]{"Clock + date","System monitor","Focus timer","Calendar"};
+  for(int n=0;n<tiles.Length;n++){
+   int index=n;
+   tiles[index]=new DeskTile(index);
+   var edit=ActionBtn(names[index],146+index*172,542,164,(s,e)=>tiles[index].Edit());
+   EventHandler showState=(s,e)=>edit.BackColor=tiles[index].ActiveTile?
+       Color.FromArgb(20,93,100):Color.FromArgb(36,59,78);
+   tiles[index].VisibleChanged+=showState;
+   showState(null,EventArgs.Empty);
+  }
+  FormClosed+=(s,e)=>{foreach(var tile in tiles)tile.Dispose();};
   debounce.Tick+=(s,e)=>{debounce.Stop();if(!paused&&WindowState!=FormWindowState.Minimized)Launch(true);};
   AutoScaleDimensions=new SizeF(96,96); PerformAutoScale(); Shown+=(s,e)=>Scan();
   Resize+=(s,e)=>{if(WindowState==FormWindowState.Minimized){debounce.Stop();End(ref preview);}else Queue();};
@@ -141,4 +154,5 @@ class Gallery:Form {
  }
  [STAThread]static void Main(){bool first;using(var m=new System.Threading.Mutex(true,"Local\\LumenWallDriftPanel",out first)){if(!first)return;SetProcessDpiAwarenessContext(new IntPtr(-4));Application.EnableVisualStyles();Application.Run(new Gallery());}}
 }
+
 

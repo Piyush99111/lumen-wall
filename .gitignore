@@ -1,2 +1,16 @@
 /target/
+/dist/
+*.exe
+*.dll
 *.pdb
+*.zip
+widget-*.txt
+VideoSources.txt
+*.[mM][pP]4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.avi
+/Wallpapers/Eco/
+/Wallpapers/Balanced/
